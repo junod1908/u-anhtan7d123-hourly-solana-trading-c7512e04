@@ -1,5 +1,9 @@
 # 30h Momentum, 12h Rebal, Top4, Gate0%, 50% Inv, 21% Start
 
+[![make.fun · u-anhtan7d123-hourly-solana-trading-c7512e04](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/junod1908/u-anhtan7d123-hourly-solana-trading-c7512e04/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/junod1908/u-anhtan7d123-hourly-solana-trading-c7512e04/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+
 [![make.fun](https://make.fun/badge.svg)](https://make.fun)
 
 Defensive paper bot for hourly Solana bars (`bars-replay/v1`): 72 bars,
